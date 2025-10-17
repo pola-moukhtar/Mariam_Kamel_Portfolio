@@ -56,7 +56,7 @@ function Banner() {
                         {({isVisible})=>
                         <div className={isVisible?"animate__animated animate__jackInTheBox":""}>
                         <span className='tagline'>Welcome to my  Portfolio</span>
-                        <h1>{"Hi I'm Shubhanshi"}</h1><span className='wrap'><h3>{text}</h3> </span>
+                        <h1>{"Hi I'm Mariam"}</h1><span className='wrap'><h3>{text}</h3> </span>
                         <p>"A Wonderful Dentist  with a knack for pulling out teeth and watching people cry in misery and discomfort, A strong believer in smacking over-pampered  kids "</p>
                         </div>}</TrackVisibility>
                     </Col>
